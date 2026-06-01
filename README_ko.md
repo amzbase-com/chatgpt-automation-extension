@@ -1,12 +1,12 @@
-[![Chrome에 추가 — 무료](https://img.shields.io/badge/⬇_Chrome에_추가-무료-success?style=for-the-badge&logo=googlechrome&logoColor=white)]({{EXTENSION_URL}}?hl=ko)
+[![Chrome에 추가 — 무료](https://img.shields.io/badge/⬇_Chrome에_추가-무료-success?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/amzbase-com/chatgpt-automation-extension?hl=ko)
 
 # 🚀 ChatGPT Automation — chatgpt.com용 일괄 프롬프트 & 대량 이미지 생성
 
 > **언어:** [![English](https://img.shields.io/badge/English-lightgrey?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/中文-lightgrey?style=flat-square)](README_zh.md) [![한국어](https://img.shields.io/badge/한국어-blue?style=flat-square)](README_ko.md) [![日本語](https://img.shields.io/badge/日本語-lightgrey?style=flat-square)](README_ja.md) [![Deutsch](https://img.shields.io/badge/Deutsch-lightgrey?style=flat-square)](README_de.md) [![Français](https://img.shields.io/badge/Français-lightgrey?style=flat-square)](README_fr.md) [![Русский](https://img.shields.io/badge/Русский-lightgrey?style=flat-square)](README_ru.md)
 
-**ChatGPT Automation**은 [chatgpt.com]({{WEBSITE_URL}})을 손이 필요 없는 일괄 처리 엔진으로 바꿔 주는 Chrome 확장 프로그램입니다. 프롬프트를 하나씩 붙여넣는 대신, 수십·수백 개의 프롬프트를 대기열에 넣어 두면 확장 프로그램이 자동으로 제출하고, 속도 제한을 피하며, 모든 응답을 수집하고 결과를 내려받습니다. ChatGPT를 대규모로 사용하면서 탭을 지켜보는 데 지친 작가, 마케터, 프롬프트 엔지니어, 크리에이터를 위해 만들어졌습니다.
+**ChatGPT Automation**은 [chatgpt.com](https://chatgpt.com)을 손이 필요 없는 일괄 처리 엔진으로 바꿔 주는 Chrome 확장 프로그램입니다. 프롬프트를 하나씩 붙여넣는 대신, 수십·수백 개의 프롬프트를 대기열에 넣어 두면 확장 프로그램이 자동으로 제출하고, 속도 제한을 피하며, 모든 응답을 수집하고 결과를 내려받습니다. ChatGPT를 대규모로 사용하면서 탭을 지켜보는 데 지친 작가, 마케터, 프롬프트 엔지니어, 크리에이터를 위해 만들어졌습니다.
 
-👉 **자세한 소개와 데모는 [{{WEBSITE_URL}}]({{WEBSITE_URL}}) 에서 확인하세요.**
+👉 **자세한 소개와 데모는 [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension) 에서 확인하세요.**
 
 -----
 
@@ -34,7 +34,7 @@
 ## 📥 설치
 
 ### Chrome 웹 스토어에서 (권장)
-1. Chrome 웹 스토어의 [ChatGPT Automation 페이지]({{EXTENSION_URL}}?hl=ko)를 엽니다.
+1. Chrome 웹 스토어의 [ChatGPT Automation 페이지](https://github.com/amzbase-com/chatgpt-automation-extension?hl=ko)를 엽니다.
 2. **Chrome에 추가**를 클릭하고 확인합니다.
 3. 확장 프로그램을 툴바에 고정해 언제든 한 번에 실행하세요.
 
@@ -175,7 +175,7 @@ Chromium 기반 브라우저 전부에서 작동합니다 — Chrome, Edge, Brav
 ## ❓ 자주 묻는 질문
 
 **ChatGPT Automation은 무료인가요?**
-네 — Chrome 웹 스토어에서 무료로 설치할 수 있습니다. 최신 정보는 [{{WEBSITE_URL}}]({{WEBSITE_URL}})에서 확인하세요.
+네 — Chrome 웹 스토어에서 무료로 설치할 수 있습니다. 최신 정보는 [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension)에서 확인하세요.
 
 **OpenAI API 키가 필요한가요?**
 아니요. ChatGPT Automation은 평소의 chatgpt.com 세션 위에서 바로 작동합니다 — API 키도, 추가 과금도 없습니다.
@@ -203,14 +203,14 @@ Chromium 기반 브라우저 전부에서 작동합니다 — Chrome, Edge, Brav
 * **콘텐츠 미수집.** 프롬프트, 이미지, 채팅 기록을 저장하거나 전송하지 않습니다.
 * **설정은 로컬 전용.** 환경설정은 브라우저 로컬 저장소에 보관되며 탭 간에 동기화됩니다.
 
-전체 개인정보 안내는 [{{WEBSITE_URL}}]({{WEBSITE_URL}})에 공개되어 있습니다.
+전체 개인정보 안내는 [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension)에 공개되어 있습니다.
 
 ---
 
 ## 📞 지원 및 링크
 
-* **웹사이트:** [{{WEBSITE_URL}}]({{WEBSITE_URL}})
-* **확장 프로그램 받기:** [Chrome 웹 스토어]({{EXTENSION_URL}}?hl=ko)
+* **웹사이트:** [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension)
+* **확장 프로그램 받기:** [Chrome 웹 스토어](https://github.com/amzbase-com/chatgpt-automation-extension?hl=ko)
 * **버그 신고:** 확장 프로그램 안의 "버그 신고" 링크를 사용하세요.
 
 ---
@@ -227,4 +227,4 @@ Copyright © 2026 ChatGPT Automation. All rights reserved. 본 소프트웨어�
 
 ---
 
-**ChatGPT를 대규모로 사용하는 사람들을 위해 만들었습니다. [{{WEBSITE_URL}}]({{WEBSITE_URL}})에서 자동화를 시작하세요.**
+**ChatGPT를 대규모로 사용하는 사람들을 위해 만들었습니다. [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension)에서 자동화를 시작하세요.**

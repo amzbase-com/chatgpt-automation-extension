@@ -1,12 +1,12 @@
-[![Добавить в Chrome — бесплатно](https://img.shields.io/badge/⬇_Добавить_в_Chrome-Бесплатно-success?style=for-the-badge&logo=googlechrome&logoColor=white)]({{EXTENSION_URL}}?hl=ru)
+[![Добавить в Chrome — бесплатно](https://img.shields.io/badge/⬇_Добавить_в_Chrome-Бесплатно-success?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/amzbase-com/chatgpt-automation-extension?hl=ru)
 
 # 🚀 ChatGPT Automation — пакетные промпты и массовая генерация изображений для chatgpt.com
 
 > **Языки:** [![English](https://img.shields.io/badge/English-lightgrey?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/中文-lightgrey?style=flat-square)](README_zh.md) [![한국어](https://img.shields.io/badge/한국어-lightgrey?style=flat-square)](README_ko.md) [![日本語](https://img.shields.io/badge/日本語-lightgrey?style=flat-square)](README_ja.md) [![Deutsch](https://img.shields.io/badge/Deutsch-lightgrey?style=flat-square)](README_de.md) [![Français](https://img.shields.io/badge/Français-lightgrey?style=flat-square)](README_fr.md) [![Русский](https://img.shields.io/badge/Русский-blue?style=flat-square)](README_ru.md)
 
-**ChatGPT Automation** — это расширение для Chrome, которое превращает [chatgpt.com]({{WEBSITE_URL}}) в автономный пакетный движок. Вместо того чтобы вставлять промпты по одному, вы ставите в очередь десятки — или сотни — промптов, а расширение само их отправляет, обходит лимиты скорости, собирает каждый ответ и автоматически скачивает результаты. Создано для авторов, маркетологов, промпт-инженеров и креаторов, которые используют ChatGPT в больших объёмах и устали следить за вкладкой.
+**ChatGPT Automation** — это расширение для Chrome, которое превращает [chatgpt.com](https://chatgpt.com) в автономный пакетный движок. Вместо того чтобы вставлять промпты по одному, вы ставите в очередь десятки — или сотни — промптов, а расширение само их отправляет, обходит лимиты скорости, собирает каждый ответ и автоматически скачивает результаты. Создано для авторов, маркетологов, промпт-инженеров и креаторов, которые используют ChatGPT в больших объёмах и устали следить за вкладкой.
 
-👉 **Подробности и демо — на [{{WEBSITE_URL}}]({{WEBSITE_URL}})**
+👉 **Подробности и демо — на [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension)**
 
 -----
 
@@ -34,7 +34,7 @@
 ## 📥 Установка
 
 ### Из Chrome Web Store (рекомендуется)
-1. Откройте [страницу ChatGPT Automation]({{EXTENSION_URL}}?hl=ru) в Chrome Web Store.
+1. Откройте [страницу ChatGPT Automation](https://github.com/amzbase-com/chatgpt-automation-extension?hl=ru) в Chrome Web Store.
 2. Нажмите **Установить** и подтвердите.
 3. Закрепите расширение на панели инструментов, чтобы оно всегда было в один клик.
 
@@ -175,7 +175,7 @@
 ## ❓ Частые вопросы
 
 **ChatGPT Automation бесплатно?**
-Да — установка из Chrome Web Store бесплатна. Актуальные детали — на [{{WEBSITE_URL}}]({{WEBSITE_URL}}).
+Да — установка из Chrome Web Store бесплатна. Актуальные детали — на [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension).
 
 **Нужен ли ключ OpenAI API?**
 Нет. ChatGPT Automation работает прямо поверх вашей обычной сессии chatgpt.com — без API-ключа и без дополнительной оплаты.
@@ -203,14 +203,14 @@
 * **Не собираем контент.** Мы не храним и не передаём ваши промпты, изображения или историю чатов.
 * **Настройки только локально.** Предпочтения хранятся в локальном хранилище браузера и синхронизируются между вкладками.
 
-Полные сведения о конфиденциальности опубликованы на [{{WEBSITE_URL}}]({{WEBSITE_URL}}).
+Полные сведения о конфиденциальности опубликованы на [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension).
 
 ---
 
 ## 📞 Поддержка и ссылки
 
-* **Сайт:** [{{WEBSITE_URL}}]({{WEBSITE_URL}})
-* **Получить расширение:** [Chrome Web Store]({{EXTENSION_URL}}?hl=ru)
+* **Сайт:** [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension)
+* **Получить расширение:** [Chrome Web Store](https://github.com/amzbase-com/chatgpt-automation-extension?hl=ru)
 * **Сообщить об ошибке:** Используйте ссылку «Сообщить об ошибке» внутри расширения.
 
 ---
@@ -227,4 +227,4 @@ Copyright © 2026 ChatGPT Automation. Все права защищены. Это
 
 ---
 
-**Создано для тех, кто использует ChatGPT в больших объёмах. Начните автоматизацию на [{{WEBSITE_URL}}]({{WEBSITE_URL}}).**
+**Создано для тех, кто использует ChatGPT в больших объёмах. Начните автоматизацию на [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension).**

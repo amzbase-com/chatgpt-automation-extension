@@ -1,12 +1,12 @@
-[![添加到 Chrome — 免费](https://img.shields.io/badge/⬇_添加到_Chrome-免费-success?style=for-the-badge&logo=googlechrome&logoColor=white)]({{EXTENSION_URL}}?hl=zh)
+[![添加到 Chrome — 免费](https://img.shields.io/badge/⬇_添加到_Chrome-免费-success?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/amzbase-com/chatgpt-automation-extension?hl=zh)
 
 # 🚀 ChatGPT Automation — chatgpt.com 批量提示词与批量出图工具
 
 > **语言：** [![English](https://img.shields.io/badge/English-lightgrey?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/中文-blue?style=flat-square)](README_zh.md) [![한국어](https://img.shields.io/badge/한국어-lightgrey?style=flat-square)](README_ko.md) [![日本語](https://img.shields.io/badge/日本語-lightgrey?style=flat-square)](README_ja.md) [![Deutsch](https://img.shields.io/badge/Deutsch-lightgrey?style=flat-square)](README_de.md) [![Français](https://img.shields.io/badge/Français-lightgrey?style=flat-square)](README_fr.md) [![Русский](https://img.shields.io/badge/Русский-lightgrey?style=flat-square)](README_ru.md)
 
-**ChatGPT Automation** 是一款 Chrome 扩展，把 [chatgpt.com]({{WEBSITE_URL}}) 变成一台免值守的批量引擎。不必再一条条粘贴提示词——你只需把几十、上百条提示词排进队列，扩展会自动提交、避开限速、抓取每一条回复，并自动下载结果。它为需要规模化使用 ChatGPT 的写作者、营销人、提示词工程师和创作者而生，让你彻底告别守着标签页的日子。
+**ChatGPT Automation** 是一款 Chrome 扩展，把 [chatgpt.com](https://chatgpt.com) 变成一台免值守的批量引擎。不必再一条条粘贴提示词——你只需把几十、上百条提示词排进队列，扩展会自动提交、避开限速、抓取每一条回复，并自动下载结果。它为需要规模化使用 ChatGPT 的写作者、营销人、提示词工程师和创作者而生，让你彻底告别守着标签页的日子。
 
-👉 **更多介绍与演示见 [{{WEBSITE_URL}}]({{WEBSITE_URL}})**
+👉 **更多介绍与演示见 [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension)**
 
 -----
 
@@ -34,7 +34,7 @@
 ## 📥 安装
 
 ### 通过 Chrome 应用商店（推荐）
-1. 打开 Chrome 应用商店的 [ChatGPT Automation 页面]({{EXTENSION_URL}}?hl=zh)。
+1. 打开 Chrome 应用商店的 [ChatGPT Automation 页面](https://github.com/amzbase-com/chatgpt-automation-extension?hl=zh)。
 2. 点击 **添加至 Chrome** 并确认。
 3. 把扩展固定到工具栏，随时一键可用。
 
@@ -175,7 +175,7 @@
 ## ❓ 常见问题
 
 **ChatGPT Automation 收费吗？**
-不收费——可从 Chrome 应用商店免费安装。最新信息见 [{{WEBSITE_URL}}]({{WEBSITE_URL}})。
+不收费——可从 Chrome 应用商店免费安装。最新信息见 [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension)。
 
 **需要 OpenAI API Key 吗？**
 不需要。ChatGPT Automation 直接基于你正常的 chatgpt.com 会话工作——无需 API Key，也不产生额外计费。
@@ -203,14 +203,14 @@
 * **不收集内容。** 我们不存储、不传输你的提示词、图片或聊天记录。
 * **设置仅本地。** 偏好保存在浏览器本地存储，并在你的多个标签页间同步。
 
-完整隐私说明发布于 [{{WEBSITE_URL}}]({{WEBSITE_URL}})。
+完整隐私说明发布于 [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension)。
 
 ---
 
 ## 📞 支持与链接
 
-* **官网：** [{{WEBSITE_URL}}]({{WEBSITE_URL}})
-* **获取扩展：** [Chrome 应用商店]({{EXTENSION_URL}}?hl=zh)
+* **官网：** [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension)
+* **获取扩展：** [Chrome 应用商店](https://github.com/amzbase-com/chatgpt-automation-extension?hl=zh)
 * **反馈 Bug：** 使用扩展内的“报告问题”链接。
 
 ---
@@ -227,4 +227,4 @@
 
 ---
 
-**为规模化使用 ChatGPT 的人而造。前往 [{{WEBSITE_URL}}]({{WEBSITE_URL}}) 开始自动化。**
+**为规模化使用 ChatGPT 的人而造。前往 [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension) 开始自动化。**

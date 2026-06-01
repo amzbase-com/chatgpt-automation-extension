@@ -1,12 +1,12 @@
-[![Add to Chrome — Free](https://img.shields.io/badge/⬇_Add_to_Chrome-Free-success?style=for-the-badge&logo=googlechrome&logoColor=white)]({{EXTENSION_URL}}?hl=en)
+[![Add to Chrome — Free](https://img.shields.io/badge/⬇_Add_to_Chrome-Free-success?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/amzbase-com/chatgpt-automation-extension?hl=en)
 
 # 🚀 ChatGPT Automation — Batch Prompts & Bulk Image Generation for chatgpt.com
 
 > **Languages:** [![English](https://img.shields.io/badge/English-blue?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/中文-lightgrey?style=flat-square)](README_zh.md) [![한국어](https://img.shields.io/badge/한국어-lightgrey?style=flat-square)](README_ko.md) [![日本語](https://img.shields.io/badge/日本語-lightgrey?style=flat-square)](README_ja.md) [![Deutsch](https://img.shields.io/badge/Deutsch-lightgrey?style=flat-square)](README_de.md) [![Français](https://img.shields.io/badge/Français-lightgrey?style=flat-square)](README_fr.md) [![Русский](https://img.shields.io/badge/Русский-lightgrey?style=flat-square)](README_ru.md)
 
-**ChatGPT Automation** is a Chrome extension that turns [chatgpt.com]({{WEBSITE_URL}}) into a hands-free batch engine. Instead of pasting prompts one at a time, you queue dozens — or hundreds — of prompts and let the extension submit them, wait out the rate limits, capture every response, and download the results automatically. It's built for writers, marketers, prompt engineers, and creators who run ChatGPT at scale and are tired of babysitting the tab.
+**ChatGPT Automation** is a Chrome extension that turns [chatgpt.com](https://chatgpt.com) into a hands-free batch engine. Instead of pasting prompts one at a time, you queue dozens — or hundreds — of prompts and let the extension submit them, wait out the rate limits, capture every response, and download the results automatically. It's built for writers, marketers, prompt engineers, and creators who run ChatGPT at scale and are tired of babysitting the tab.
 
-👉 **Learn more and watch demos at [{{WEBSITE_URL}}]({{WEBSITE_URL}})**
+👉 **Learn more and watch demos at [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension)**
 
 -----
 
@@ -34,7 +34,7 @@
 ## 📥 Installation
 
 ### From the Chrome Web Store (recommended)
-1. Open the [ChatGPT Automation listing]({{EXTENSION_URL}}?hl=en) on the Chrome Web Store.
+1. Open the [ChatGPT Automation listing](https://github.com/amzbase-com/chatgpt-automation-extension?hl=en) on the Chrome Web Store.
 2. Click **Add to Chrome**, then confirm.
 3. Pin the extension to your toolbar so it's always one click away.
 
@@ -175,7 +175,7 @@ Open the **Settings** tab to tune how ChatGPT Automation behaves.
 ## ❓ Frequently Asked Questions
 
 **Is ChatGPT Automation free?**
-Yes — install it from the Chrome Web Store at no cost. See the latest details at [{{WEBSITE_URL}}]({{WEBSITE_URL}}).
+Yes — install it from the Chrome Web Store at no cost. See the latest details at [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension).
 
 **Do I need an OpenAI API key?**
 No. ChatGPT Automation works directly on top of your normal chatgpt.com session — no API key, no extra billing.
@@ -203,14 +203,14 @@ Everything stays local. See **Privacy & Data** below.
 * **No content collection.** We don't store or transmit your prompts, images, or chat history.
 * **Local-only settings.** Preferences live in your browser's local storage and sync across your tabs.
 
-Full privacy details are published at [{{WEBSITE_URL}}]({{WEBSITE_URL}}).
+Full privacy details are published at [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension).
 
 ---
 
 ## 📞 Support & Links
 
-* **Website:** [{{WEBSITE_URL}}]({{WEBSITE_URL}})
-* **Get the extension:** [Chrome Web Store]({{EXTENSION_URL}}?hl=en)
+* **Website:** [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension)
+* **Get the extension:** [Chrome Web Store](https://github.com/amzbase-com/chatgpt-automation-extension?hl=en)
 * **Bug reports:** Use the "Report a bug" link inside the extension.
 
 ---
@@ -227,4 +227,4 @@ Copyright © 2026 ChatGPT Automation. All rights reserved. This software is prop
 
 ---
 
-**Built for people who run ChatGPT at scale. Start automating at [{{WEBSITE_URL}}]({{WEBSITE_URL}}).**
+**Built for people who run ChatGPT at scale. Start automating at [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension).**

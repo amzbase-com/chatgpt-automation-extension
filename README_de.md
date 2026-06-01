@@ -1,12 +1,12 @@
-[![Zu Chrome hinzufügen — kostenlos](https://img.shields.io/badge/⬇_Zu_Chrome_hinzufügen-Kostenlos-success?style=for-the-badge&logo=googlechrome&logoColor=white)]({{EXTENSION_URL}}?hl=de)
+[![Zu Chrome hinzufügen — kostenlos](https://img.shields.io/badge/⬇_Zu_Chrome_hinzufügen-Kostenlos-success?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/amzbase-com/chatgpt-automation-extension?hl=de)
 
 # 🚀 ChatGPT Automation — Stapel-Prompts & Massen-Bildgenerierung für chatgpt.com
 
 > **Sprachen:** [![English](https://img.shields.io/badge/English-lightgrey?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/中文-lightgrey?style=flat-square)](README_zh.md) [![한국어](https://img.shields.io/badge/한국어-lightgrey?style=flat-square)](README_ko.md) [![日本語](https://img.shields.io/badge/日本語-lightgrey?style=flat-square)](README_ja.md) [![Deutsch](https://img.shields.io/badge/Deutsch-blue?style=flat-square)](README_de.md) [![Français](https://img.shields.io/badge/Français-lightgrey?style=flat-square)](README_fr.md) [![Русский](https://img.shields.io/badge/Русский-lightgrey?style=flat-square)](README_ru.md)
 
-**ChatGPT Automation** ist eine Chrome-Erweiterung, die [chatgpt.com]({{WEBSITE_URL}}) in eine freihändige Stapelverarbeitungs-Engine verwandelt. Statt Prompts einzeln einzufügen, stellst du Dutzende – oder Hunderte – in eine Warteschlange, und die Erweiterung übernimmt das Absenden, umgeht Rate-Limits, erfasst jede Antwort und lädt die Ergebnisse automatisch herunter. Gebaut für Autoren, Marketer, Prompt-Engineers und Kreative, die ChatGPT im großen Maßstab nutzen und es leid sind, den Tab zu überwachen.
+**ChatGPT Automation** ist eine Chrome-Erweiterung, die [chatgpt.com](https://chatgpt.com) in eine freihändige Stapelverarbeitungs-Engine verwandelt. Statt Prompts einzeln einzufügen, stellst du Dutzende – oder Hunderte – in eine Warteschlange, und die Erweiterung übernimmt das Absenden, umgeht Rate-Limits, erfasst jede Antwort und lädt die Ergebnisse automatisch herunter. Gebaut für Autoren, Marketer, Prompt-Engineers und Kreative, die ChatGPT im großen Maßstab nutzen und es leid sind, den Tab zu überwachen.
 
-👉 **Mehr Infos und Demos auf [{{WEBSITE_URL}}]({{WEBSITE_URL}})**
+👉 **Mehr Infos und Demos auf [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension)**
 
 -----
 
@@ -34,7 +34,7 @@
 ## 📥 Installation
 
 ### Über den Chrome Web Store (empfohlen)
-1. Öffne die [ChatGPT-Automation-Seite]({{EXTENSION_URL}}?hl=de) im Chrome Web Store.
+1. Öffne die [ChatGPT-Automation-Seite](https://github.com/amzbase-com/chatgpt-automation-extension?hl=de) im Chrome Web Store.
 2. Klicke auf **Hinzufügen** und bestätige.
 3. Hefte die Erweiterung an die Symbolleiste, damit sie immer einen Klick entfernt ist.
 
@@ -175,7 +175,7 @@ Transformiere einen Satz Quellbilder mit einem leitenden Prompt – restylen, ve
 ## ❓ Häufige Fragen
 
 **Ist ChatGPT Automation kostenlos?**
-Ja – Installation aus dem Chrome Web Store ohne Kosten. Aktuelle Details auf [{{WEBSITE_URL}}]({{WEBSITE_URL}}).
+Ja – Installation aus dem Chrome Web Store ohne Kosten. Aktuelle Details auf [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension).
 
 **Brauche ich einen OpenAI-API-Schlüssel?**
 Nein. ChatGPT Automation arbeitet direkt auf deiner normalen chatgpt.com-Sitzung – kein API-Schlüssel, keine Zusatzkosten.
@@ -203,14 +203,14 @@ Alles bleibt lokal. Siehe **Datenschutz & Daten** unten.
 * **Keine Inhaltserfassung.** Wir speichern und übertragen weder deine Prompts noch Bilder oder Chatverläufe.
 * **Einstellungen nur lokal.** Präferenzen liegen im lokalen Speicher des Browsers und synchronisieren sich über deine Tabs.
 
-Vollständige Datenschutzhinweise auf [{{WEBSITE_URL}}]({{WEBSITE_URL}}).
+Vollständige Datenschutzhinweise auf [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension).
 
 ---
 
 ## 📞 Support & Links
 
-* **Website:** [{{WEBSITE_URL}}]({{WEBSITE_URL}})
-* **Erweiterung holen:** [Chrome Web Store]({{EXTENSION_URL}}?hl=de)
+* **Website:** [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension)
+* **Erweiterung holen:** [Chrome Web Store](https://github.com/amzbase-com/chatgpt-automation-extension?hl=de)
 * **Fehler melden:** Nutze den Link „Fehler melden" in der Erweiterung.
 
 ---
@@ -227,4 +227,4 @@ Copyright © 2026 ChatGPT Automation. Alle Rechte vorbehalten. Diese Software is
 
 ---
 
-**Gebaut für alle, die ChatGPT im großen Maßstab nutzen. Starte die Automatisierung auf [{{WEBSITE_URL}}]({{WEBSITE_URL}}).**
+**Gebaut für alle, die ChatGPT im großen Maßstab nutzen. Starte die Automatisierung auf [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension).**

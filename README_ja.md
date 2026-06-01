@@ -1,12 +1,12 @@
-[![Chrome に追加 — 無料](https://img.shields.io/badge/⬇_Chrome に追加-無料-success?style=for-the-badge&logo=googlechrome&logoColor=white)]({{EXTENSION_URL}}?hl=ja)
+[![Chrome に追加 — 無料](https://img.shields.io/badge/⬇_Chrome に追加-無料-success?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/amzbase-com/chatgpt-automation-extension?hl=ja)
 
 # 🚀 ChatGPT Automation — chatgpt.com 用の一括プロンプト & 大量画像生成
 
 > **言語:** [![English](https://img.shields.io/badge/English-lightgrey?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/中文-lightgrey?style=flat-square)](README_zh.md) [![한국어](https://img.shields.io/badge/한국어-lightgrey?style=flat-square)](README_ko.md) [![日本語](https://img.shields.io/badge/日本語-blue?style=flat-square)](README_ja.md) [![Deutsch](https://img.shields.io/badge/Deutsch-lightgrey?style=flat-square)](README_de.md) [![Français](https://img.shields.io/badge/Français-lightgrey?style=flat-square)](README_fr.md) [![Русский](https://img.shields.io/badge/Русский-lightgrey?style=flat-square)](README_ru.md)
 
-**ChatGPT Automation** は、[chatgpt.com]({{WEBSITE_URL}}) を手離しの一括処理エンジンに変える Chrome 拡張機能です。プロンプトを 1 つずつ貼り付ける代わりに、数十〜数百件をキューに入れておけば、拡張機能が自動で送信し、レート制限をかわし、すべての応答を取得して結果をダウンロードします。ChatGPT を大規模に使い、タブに張り付くのに疲れたライター・マーケター・プロンプトエンジニア・クリエイターのために作られています。
+**ChatGPT Automation** は、[chatgpt.com](https://chatgpt.com) を手離しの一括処理エンジンに変える Chrome 拡張機能です。プロンプトを 1 つずつ貼り付ける代わりに、数十〜数百件をキューに入れておけば、拡張機能が自動で送信し、レート制限をかわし、すべての応答を取得して結果をダウンロードします。ChatGPT を大規模に使い、タブに張り付くのに疲れたライター・マーケター・プロンプトエンジニア・クリエイターのために作られています。
 
-👉 **詳しい紹介とデモは [{{WEBSITE_URL}}]({{WEBSITE_URL}}) をご覧ください。**
+👉 **詳しい紹介とデモは [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension) をご覧ください。**
 
 -----
 
@@ -34,7 +34,7 @@
 ## 📥 インストール
 
 ### Chrome ウェブストアから（推奨）
-1. Chrome ウェブストアの [ChatGPT Automation ページ]({{EXTENSION_URL}}?hl=ja) を開きます。
+1. Chrome ウェブストアの [ChatGPT Automation ページ](https://github.com/amzbase-com/chatgpt-automation-extension?hl=ja) を開きます。
 2. **Chrome に追加** をクリックして確認します。
 3. 拡張機能をツールバーに固定して、いつでもワンクリックで使えるようにしましょう。
 
@@ -175,7 +175,7 @@ Chromium ベースのブラウザすべてで動作します — Chrome、Edge�
 ## ❓ よくある質問
 
 **ChatGPT Automation は無料ですか？**
-はい — Chrome ウェブストアから無料でインストールできます。最新情報は [{{WEBSITE_URL}}]({{WEBSITE_URL}}) をご覧ください。
+はい — Chrome ウェブストアから無料でインストールできます。最新情報は [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension) をご覧ください。
 
 **OpenAI API キーは必要ですか？**
 いいえ。ChatGPT Automation は通常の chatgpt.com セッションの上で直接動作します — API キーも追加課金も不要です。
@@ -203,14 +203,14 @@ Chromium ベースのブラウザすべてで動作します — Chrome、Edge�
 * **コンテンツを収集しません。** プロンプト・画像・チャット履歴を保存も送信もしません。
 * **設定はローカルのみ。** 設定はブラウザのローカルストレージに保存され、タブ間で同期されます。
 
-詳しいプライバシー情報は [{{WEBSITE_URL}}]({{WEBSITE_URL}}) で公開しています。
+詳しいプライバシー情報は [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension) で公開しています。
 
 ---
 
 ## 📞 サポートとリンク
 
-* **ウェブサイト:** [{{WEBSITE_URL}}]({{WEBSITE_URL}})
-* **拡張機能を入手:** [Chrome ウェブストア]({{EXTENSION_URL}}?hl=ja)
+* **ウェブサイト:** [https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension)
+* **拡張機能を入手:** [Chrome ウェブストア](https://github.com/amzbase-com/chatgpt-automation-extension?hl=ja)
 * **バグ報告:** 拡張機能内の「バグを報告」リンクをご利用ください。
 
 ---
@@ -227,4 +227,4 @@ Copyright © 2026 ChatGPT Automation. All rights reserved. 本ソフトウェア
 
 ---
 
-**ChatGPT を大規模に使う人のために作りました。[{{WEBSITE_URL}}]({{WEBSITE_URL}}) で自動化を始めましょう。**
+**ChatGPT を大規模に使う人のために作りました。[https://github.com/amzbase-com/chatgpt-automation-extension](https://github.com/amzbase-com/chatgpt-automation-extension) で自動化を始めましょう。**
